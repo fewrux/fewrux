@@ -1,12 +1,11 @@
-"_Hello, my friend. Stay awhile and [listen](https://www.youtube.com/watch?v=4zABc79sq2c)..._"
+<!-- "_Hello, my friend. Stay awhile and [listen](https://www.youtube.com/watch?v=4zABc79sq2c)..._" -->
 
 **Software Engineer** with a passion for **Rust** and **Linux**.
 
 Mostly a **backender**, but with a keen eye for **frontend** as well (heritage from my Copywriter days).
 
-🦀 _May your `Result` always be `Ok`, your lifetimes explicit, and your `unwrap()`s nonexistent._
+<!-- 🦀 _May your `Result` always be `Ok`, your lifetimes explicit, and your `unwrap()`s nonexistent._
 
-<!--
 <br>
 
 ## Epic Quest to Recreate Everything in Rust
