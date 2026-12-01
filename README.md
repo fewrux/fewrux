@@ -1,10 +1,10 @@
 <!-- "_Hello, my friend. Stay awhile and [listen](https://www.youtube.com/watch?v=4zABc79sq2c)..._" -->
-
+<!-- 
 **Software Engineer** with a passion for **Rust** and **Linux**.
 
 Mostly a **backender**, but with a keen eye for **frontend** as well (heritage from my Copywriter days).
 
-<!-- 🦀 _May your `Result` always be `Ok`, your lifetimes explicit, and your `unwrap()`s nonexistent._
+🦀 _May your `Result` always be `Ok`, your lifetimes explicit, and your `unwrap()`s nonexistent._
 
 <br>
 
@@ -93,7 +93,7 @@ Mostly a **backender**, but with a keen eye for **frontend** as well (heritage f
   </table>
 </a>
 </div> 
--->
+
 
 ##
 
@@ -103,3 +103,4 @@ Mostly a **backender**, but with a keen eye for **frontend** as well (heritage f
   <a href="https://www.linkedin.com/in/fewrux" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
   <a href="mailto:fewrux@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
 </div>
+-->
